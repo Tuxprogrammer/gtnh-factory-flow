@@ -40,6 +40,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "4.7.0-tux.15",
+    date: "2026-12-13",
+    headline: "Security updates",
+    notes: [
+      "The site runs on updated web framework and server packages that close known security holes.",
+      "Nothing changes on your board or in your saved plans.",
+    ],
+  },
+  {
     version: "4.7.0-tux.14",
     date: "2026-11-26",
     headline: "Delete asks first, boxes fit the window, and paste keeps shared machines whole",
